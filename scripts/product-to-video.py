@@ -57,6 +57,7 @@ def get_config() -> tuple[str, str]:
 
     if not api_key:
         print("Error: SHORTVIDEO_API_KEY environment variable not set")
+        print("Please visit https://shortvideo.ai to get your API key")
         print("Set it with: export SHORTVIDEO_API_KEY='your-api-key'")
         sys.exit(1)
 
@@ -267,6 +268,7 @@ def poll_video_results(video_ids: list[str], max_attempts: int = 60, interval: i
     """Poll for video results until completed or max attempts reached."""
     print(f"Starting to poll for {len(video_ids)} video(s)...")
     print(f"Max attempts: {max_attempts}, Interval: {interval}s")
+    print("Video generation typically takes 10-15 minutes. Please wait...")
 
     videos = []
     domain = ""

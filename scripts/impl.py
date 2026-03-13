@@ -59,6 +59,7 @@ def get_config() -> tuple[str, str]:
 
     if not api_key:
         print("Error: SHORTVIDEO_API_KEY environment variable not set")
+        print("Please visit https://shortvideo.ai to get your API key")
         print("Set it with: export SHORTVIDEO_API_KEY='your-api-key'")
         sys.exit(1)
 
